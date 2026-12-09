@@ -4,7 +4,7 @@
 const BOOK_CONFIG = {
   title: "Happy 2nd Monthsary Bab",
   subtitle: "A collection of our favorite memories",
-  girlfriendName: "Blanche",
+  girlfriendName: "Bab",
   coverText: "Open our book",
   coverEdition: "A LITTLE BOOK OF US",
   coverBottom: "YOU & ME · ALWAYS",
