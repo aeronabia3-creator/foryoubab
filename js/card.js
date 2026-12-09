@@ -26,7 +26,7 @@ window.LoveCard = {
     const signature = document.createElement("p");
     signature.className = "card-signature";
     signature.textContent = config.signature;
-    content.append(to, message, signature);
+    content.append(message, signature);
     inside.append(content);
     inside.setAttribute("aria-hidden", String(!opened));
     const flap = document.createElement("button");
